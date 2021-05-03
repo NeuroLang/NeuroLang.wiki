@@ -6,13 +6,6 @@ API documentation is available [here](https://neurolang.github.io/gen_api/neurol
 
 #### `RelationalAlgebraNotImplementedError(RelationalAlgebraError, NotImplementedError)`
 
-    This rule contains a negative literal R(v) which was not previously
-    defined as a non-negated relation.
-
-    Examples
-    --------
-    t[x, y] = r(x, y) & q(y, z)
-    s[x, y, prob(x, y)] = ~t(x, x) & q(x, y)
 
 #### `CouldNotTranslateConjunctionException(TranslateToNamedRAException)`
 
@@ -64,6 +57,16 @@ API documentation is available [here](https://neurolang.github.io/gen_api/neurol
     .. [1] S. Abiteboul, R. Hull, V. Vianu, Foundations of databases
         (Addison Wesley, 1995), Addison-Wesley.
 
+
+#### `NegativeFormulaNotNamedRelationException(TranslateToNamedRAException)`
+
+    This rule contains a negative literal R(v) which was not previously
+    defined as a non-negated relation.
+
+    Examples
+    --------
+    t[x, y] = r(x, y) & q(y, z)
+    s[x, y, prob(x, y)] = ~t(x, x) & q(x, y)
 
 ## Probabilistic Exceptions
 
